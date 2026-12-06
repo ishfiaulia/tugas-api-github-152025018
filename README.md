@@ -78,3 +78,11 @@ git log --oneline
 ## Screenshot Hasil Program
 
 ![Hasil Program](screenshots/hasil-program.png)
+
+## Informasi Pengembang
+
+Program ini dibuat untuk memenuhi tugas praktikum API, Git, dan GitHub.
+
+**Nama:** Ishfi Aulia Taufik
+
+**NIM:** 152025018
